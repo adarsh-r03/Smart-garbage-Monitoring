@@ -1,7 +1,4 @@
-﻿# Smart-Garbage-Monitoring
- ## Deployed link : https://kgvsmartgarbagemonitoring.netlify.app/
- ## youtube link : https://youtu.be/fTx8DRR-quc
-
+﻿
  🗑️ Smart Garbage Monitoring System – Final Overview
 🔧 Project Objective:
 To create an efficient, IoT-based garbage monitoring system that automates waste level detection and alerts municipal authorities when bins are nearly full, enhancing the waste management process.
@@ -39,6 +36,7 @@ Route optimization for efficient garbage collection.
 - [Adarsh R](https://github.com/adarsh-r03)
 - [Kirangv121](https://github.com/Kirangv121)
 - [Other Teammates...]
+
 
 
 
