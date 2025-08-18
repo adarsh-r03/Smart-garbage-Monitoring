@@ -34,3 +34,10 @@ Real-time waste level detection using ultrasonic sensor. Automatic lid control v
 Dashboard for centralized monitoring.
 SMS alerts to authorities when bin is full.
 Route optimization for efficient garbage collection.
+
+## 👥 Contributors
+- [Adarsh R](https://github.com/adarsh-r03)
+- [Kirangv121](https://github.com/Kirangv121)
+- Other teammates...
+
+
